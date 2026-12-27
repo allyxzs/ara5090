@@ -1,0 +1,33 @@
+{
+ "n": 5090,
+ "name": "Animated Pixel Art Planner",
+ "function": "Local animated pixel art planner with goals, tasks, deadlines and on-device reminders",
+ "palette": "#caffbf",
+ "layout": "panel",
+ "port": 50900,
+ "defaults": [
+  36.0,
+  9.0,
+  1.0,
+  9.0
+ ],
+ "result": [
+  27.0,
+  3.0,
+  18.0,
+  25.0
+ ],
+ "inputs": [
+  "Planned pixel animations",
+  "Already done",
+  "Done per week",
+  "Weeks in the plan"
+ ],
+ "outputs": [
+  "Still to do",
+  "Needed per week",
+  "Projected by the deadline",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M30 30 h20 v20 H30 Z M50 50 h20 v20 H50 Z M70 30 h20 v20 H70 Z M30 70 h20 v20 H30 Z M70 70 h20 v20 H70 Z\" fill=\"#caffbf\" opacity=\"0.75\"/><path d=\"M50 30 h20 v20 H50 Z M30 50 h20 v20 H30 Z M70 50 h20 v20 H70 Z M50 70 h20 v20 H50 Z\" fill=\"none\" stroke=\"#caffbf\" stroke-width=\"4\"/></svg>"
+}
